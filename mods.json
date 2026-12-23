@@ -1,0 +1,153 @@
+[
+  {
+    "package": "denikson/BepInExPack_Valheim",
+    "version": "5.4.2360",
+    "side": "both",
+    "dependencies": [],
+    "sha256": "6bca77b1016acfe0ffaebb6534c84b12ae8d12e5a96abbf59ec6e4526204fc6f",
+    "url": "https://thunderstore.io/package/download/denikson/BepInExPack_Valheim/5.4.2360/"
+  },
+  {
+    "package": "catosaurluna/CatosAntiCheat",
+    "version": "1.0.4",
+    "side": "both",
+    "dependencies": [
+      "denikson-BepInExPack_Valheim-5.4.2333"
+    ],
+    "sha256": "2eb1572e63f9e422fcb356a5ccdb22834f3e49ff86b0c7f2ae19ff29ad14b343",
+    "url": "https://thunderstore.io/package/download/catosaurluna/CatosAntiCheat/1.0.4/"
+  },
+  {
+    "package": "Chazman/RunicCharacterVault",
+    "version": "1.0.5",
+    "side": "both",
+    "dependencies": [
+      "denikson-BepInExPack_Valheim-5.4.2350"
+    ],
+    "sha256": "b248a3ad1635a92ddeeecadeafddde8ba4b63334b4c276827b80fd48d774fe5d",
+    "url": "https://thunderstore.io/package/download/Chazman/RunicCharacterVault/1.0.5/"
+  },
+  {
+    "package": "ValheimModding/Jotunn",
+    "version": "2.30.3",
+    "side": "both",
+    "dependencies": [
+      "denikson-BepInExPack_Valheim-5.4.2333"
+    ],
+    "sha256": "4df17317385ac0908057fa1e3ab4465eb45b858e90f43f8edc399bcfa979922c",
+    "url": "https://thunderstore.io/package/download/ValheimModding/Jotunn/2.30.3/"
+  },
+  {
+    "package": "RandyKnapp/EquipmentAndQuickSlots",
+    "version": "3.2.3",
+    "side": "both",
+    "dependencies": [
+      "denikson-BepInExPack_Valheim-5.4.2360",
+      "ValheimModding-Jotunn-2.30.3"
+    ],
+    "sha256": "62022198cfe7a711cd938301ec9fa1b9537ed20c4bc4868533952c64b11f869e",
+    "url": "https://thunderstore.io/package/download/RandyKnapp/EquipmentAndQuickSlots/3.2.3/"
+  },
+  {
+    "package": "Advize/PlantEverything",
+    "version": "1.21.4",
+    "side": "both",
+    "dependencies": [
+      "denikson-BepInExPack_Valheim-5.4.2351"
+    ],
+    "sha256": "4fc80476bcaf124fd80a82996a8a97f70c1395517f49923d9f5a693f9c2b89ed",
+    "url": "https://thunderstore.io/package/download/Advize/PlantEverything/1.21.4/"
+  },
+  {
+    "package": "OdinPlus/TeleportEverything",
+    "version": "3.0.19",
+    "side": "both",
+    "dependencies": [
+      "denikson-BepInExPack_Valheim-5.4.2350",
+      "OdinPlus-TeleportCreatures-0.4.0",
+      "OdinPlus-TeleportCarts-0.3.0",
+      "OdinPlus-TeleportBoats-0.1.8",
+      "OdinPlus-QuickTeleport-2.0.9"
+    ],
+    "sha256": "74850a03def5768660f56e5d38b58d9fd5d1dc37f3c41b19c8a841401e4e0be9",
+    "url": "https://thunderstore.io/package/download/OdinPlus/TeleportEverything/3.0.19/"
+  },
+  {
+    "package": "OdinPlus/TeleportCreatures",
+    "version": "0.4.0",
+    "side": "both",
+    "dependencies": [
+      "denikson-BepInExPack_Valheim-5.4.2350"
+    ],
+    "sha256": "e4d5127295203547ff828df7e8ee1ba79049497611416b7c766aeeafbea1f9c7",
+    "url": "https://thunderstore.io/package/download/OdinPlus/TeleportCreatures/0.4.0/"
+  },
+  {
+    "package": "DrummerCraig/TimeControl",
+    "version": "1.3.0",
+    "side": "both",
+    "dependencies": [],
+    "sha256": "205ac38df9717b499dc8c387d1aff6888be7122094421b9951b0914970c3f7e7",
+    "url": "https://thunderstore.io/package/download/DrummerCraig/TimeControl/1.3.0/"
+  },
+  {
+    "package": "romaindurand/Clock",
+    "version": "1.0.16",
+    "side": "client",
+    "dependencies": [
+      "denikson-BepInExPack_Valheim-5.4.2360"
+    ],
+    "sha256": "3fced638c5ceea24f81678c41cffb1e6961e928bede65ef16637a49d15b0a30d",
+    "url": "https://thunderstore.io/package/download/romaindurand/Clock/1.0.16/"
+  },
+  {
+    "package": "UnderHeiz/CraftFromContainers",
+    "version": "4.1.0",
+    "side": "client",
+    "dependencies": [
+      "denikson-BepInExPack_Valheim-5.4.2350"
+    ],
+    "sha256": "1c02853979c2423a97662280ec9cd51d6f372790e76d6eae705780ccc23d59a3",
+    "url": "https://thunderstore.io/package/download/UnderHeiz/CraftFromContainers/4.1.0/"
+  },
+  {
+    "package": "cjayride/InstantMonsterLootDrop",
+    "version": "0.8.7",
+    "side": "client",
+    "dependencies": [
+      "denikson-BepInExPack_Valheim-5.4.2360"
+    ],
+    "sha256": "578a12ab93990f66ceee2e765cd6af3b7b9f7d1a2e49c4cb5b0e69faca3e765e",
+    "url": "https://thunderstore.io/package/download/cjayride/InstantMonsterLootDrop/0.8.7/"
+  },
+  {
+    "package": "MainStreetGaming/MassFarming",
+    "version": "1.13.0",
+    "side": "client",
+    "dependencies": [
+      "denikson-BepInExPack_Valheim-5.4.2350"
+    ],
+    "sha256": "faedd0258bf0f3dfe84234ed00260964a3e73bb7c89184124f8988133d3d69a7",
+    "url": "https://thunderstore.io/package/download/MainStreetGaming/MassFarming/1.13.0/"
+  },
+  {
+    "package": "KompjoeFriek/ShowPlantProgress",
+    "version": "1.5.4",
+    "side": "client",
+    "dependencies": [
+      "denikson-BepInExPack_Valheim-5.4.2350"
+    ],
+    "sha256": "7564274058ad4f79bbb6d65afeb0064ea07d78a43892c98932844f35c11be75e",
+    "url": "https://thunderstore.io/package/download/KompjoeFriek/ShowPlantProgress/1.5.4/"
+  },
+  {
+    "package": "SWAGA/ValheimRecycle",
+    "version": "5.0.7",
+    "side": "client",
+    "dependencies": [
+      "denikson-BepInExPack_Valheim-5.4.2360"
+    ],
+    "sha256": "d18fde305c75b2316e3b981aa91410172efb5cc81f7d4edb8d5260356a26b848",
+    "url": "https://thunderstore.io/package/download/SWAGA/ValheimRecycle/5.0.7/"
+  }
+]

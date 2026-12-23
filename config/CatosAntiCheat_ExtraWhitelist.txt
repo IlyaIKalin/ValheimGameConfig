@@ -1,0 +1,6 @@
+fr.romaindurand.clock=1.0.16
+aedenthorn.CraftFromContainers=4.1.0
+cjayride.InstantMonsterDrop=0.8.7
+xeio.MassFarming=1.13
+kompjoefriek.showplantprogress=1.5.4
+org.lafchi.plugins.valheim_recycle=5.0.7
