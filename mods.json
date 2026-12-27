@@ -60,27 +60,27 @@
   },
   {
     "package": "OdinPlus/TeleportEverything",
-    "version": "3.0.19",
+    "version": "3.0.20",
     "side": "both",
     "dependencies": [
       "denikson-BepInExPack_Valheim-5.4.2350",
-      "OdinPlus-TeleportCreatures-0.4.0",
-      "OdinPlus-TeleportCarts-0.3.0",
-      "OdinPlus-TeleportBoats-0.1.8",
+      "OdinPlus-TeleportCreatures-0.4.1",
+      "OdinPlus-TeleportCarts-0.3.1",
+      "OdinPlus-TeleportBoats-0.1.9",
       "OdinPlus-QuickTeleport-2.0.9"
     ],
-    "sha256": "74850a03def5768660f56e5d38b58d9fd5d1dc37f3c41b19c8a841401e4e0be9",
-    "url": "https://thunderstore.io/package/download/OdinPlus/TeleportEverything/3.0.19/"
+    "sha256": "b9b84868b3d5aecad447829c8809461dca9470f6b1ae352b9a642fa810b82cce",
+    "url": "https://thunderstore.io/package/download/OdinPlus/TeleportEverything/3.0.20/"
   },
   {
     "package": "OdinPlus/TeleportCreatures",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "side": "both",
     "dependencies": [
       "denikson-BepInExPack_Valheim-5.4.2350"
     ],
-    "sha256": "e4d5127295203547ff828df7e8ee1ba79049497611416b7c766aeeafbea1f9c7",
-    "url": "https://thunderstore.io/package/download/OdinPlus/TeleportCreatures/0.4.0/"
+    "sha256": "a3ed357c9587ae3ede9a5691643f133a9afb80b110a902267d5ae1ea880d1177",
+    "url": "https://thunderstore.io/package/download/OdinPlus/TeleportCreatures/0.4.1/"
   },
   {
     "package": "DrummerCraig/TimeControl",

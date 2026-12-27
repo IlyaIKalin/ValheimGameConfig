@@ -1,6 +1,6 @@
 # ValheimGameConfig
 
-Сборка Valheim для Windows и Steam · 22.12.2026
+Сборка Valheim для Windows и Steam · 27.12.2026
 
 [Для игроков](#для-игроков) · [Для сервера](#для-сервера)
 
@@ -29,8 +29,8 @@
 | ValheimModding/Jotunn | 2.30.3 | Зависимость слотов |
 | RandyKnapp/EquipmentAndQuickSlots | 3.2.3 | Z, V, B. Предметы выпадают при смерти |
 | Advize/PlantEverything | 1.21.4 | Таймеры растений, остальные параметры новой версии по умолчанию |
-| OdinPlus/TeleportEverything | 3.0.19 | Панель Shift + ↑ |
-| OdinPlus/TeleportCreatures | 0.4.0 | Следующие за игроком союзники, радиус 10 м |
+| OdinPlus/TeleportEverything | 3.0.20 | Панель Shift + ↑ |
+| OdinPlus/TeleportCreatures | 0.4.1 | Следующие за игроком союзники, радиус 10 м |
 | DrummerCraig/TimeControl | 1.3.0 | Примерно 60 минут на сутки, без паузы при бездействии. Старая нелинейная шкала времени не воспроизведена |
 
 | Только у игроков | Версия | Назначение |
