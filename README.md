@@ -10,6 +10,8 @@
 
 Серверу и всем игрокам нужны CatosAntiCheat 1.1.1 и EquipmentAndQuickSlots 3.2.5. CatosAntiCheat перешёл на протокол 2. Игрокам нужно закрыть игру и использовать [Client.zip](dists/Client.zip). Администратору нужно остановить сервер и использовать [Server.zip](dists/Server.zip). Из своего архива скопируй только папки `BepInEx/plugins/CatosAntiCheat` и `BepInEx/plugins/EquipmentAndQuickSlots` с заменой DLL. Сохрани действующие настройки и персонажей.
 
+Если после обновления CatosAntiCheat сообщает старые версии, останови сервер или закрой игру на стороне со старой версией. В папке этой установки удали только `BepInEx\cache\chainloader_typeloader.dat` и запусти снова. BepInEx заново прочитает метаданные плагинов. В `BepInEx\LogOutput.log` проверь строки загрузки CatosAntiCheat 1.1.1 и Equipment and Quick Slots 3.2.5.
+
 ### Установка и первый вход
 
 1. Закрой Valheim и скачай [Client.zip](dists/Client.zip). В архиве уже есть BepInEx и все моды для игры.
