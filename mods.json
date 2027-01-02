@@ -9,13 +9,13 @@
   },
   {
     "package": "catosaurluna/CatosAntiCheat",
-    "version": "1.0.4",
+    "version": "1.1.1",
     "side": "both",
     "dependencies": [
       "denikson-BepInExPack_Valheim-5.4.2333"
     ],
-    "sha256": "2eb1572e63f9e422fcb356a5ccdb22834f3e49ff86b0c7f2ae19ff29ad14b343",
-    "url": "https://thunderstore.io/package/download/catosaurluna/CatosAntiCheat/1.0.4/"
+    "sha256": "2a6b2999e4a1a85a28780e4adf260534ae0e9f21a64df0517d6730fce116ba47",
+    "url": "https://thunderstore.io/package/download/catosaurluna/CatosAntiCheat/1.1.1/"
   },
   {
     "package": "Chazman/RunicCharacterVault",
@@ -39,14 +39,14 @@
   },
   {
     "package": "RandyKnapp/EquipmentAndQuickSlots",
-    "version": "3.2.3",
+    "version": "3.2.5",
     "side": "both",
     "dependencies": [
       "denikson-BepInExPack_Valheim-5.4.2360",
       "ValheimModding-Jotunn-2.30.3"
     ],
-    "sha256": "62022198cfe7a711cd938301ec9fa1b9537ed20c4bc4868533952c64b11f869e",
-    "url": "https://thunderstore.io/package/download/RandyKnapp/EquipmentAndQuickSlots/3.2.3/"
+    "sha256": "3711d760f429d46c72ed7c0efc6ae6117b94d4933eed416253fe7bca32630bdc",
+    "url": "https://thunderstore.io/package/download/RandyKnapp/EquipmentAndQuickSlots/3.2.5/"
   },
   {
     "package": "Advize/PlantEverything",

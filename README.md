@@ -1,10 +1,14 @@
 # ValheimGameConfig
 
-Сборка Valheim для Windows и Steam · 27.12.2026
+Сборка Valheim для Windows и Steam · 02.01.2027
 
 [Для игроков](#для-игроков) · [Для сервера](#для-сервера)
 
 ## Для игроков
+
+### Обновление с версии от 27.12.2026
+
+Серверу и всем игрокам нужны CatosAntiCheat 1.1.1 и EquipmentAndQuickSlots 3.2.5. CatosAntiCheat перешёл на протокол 2. Игрокам нужно закрыть игру и использовать [Client.zip](dists/Client.zip). Администратору нужно остановить сервер и использовать [Server.zip](dists/Server.zip). Из своего архива скопируй только папки `BepInEx/plugins/CatosAntiCheat` и `BepInEx/plugins/EquipmentAndQuickSlots` с заменой DLL. Сохрани действующие настройки и персонажей.
 
 ### Установка и первый вход
 
@@ -24,10 +28,10 @@
 | На обеих сторонах | Версия | Назначение |
 |---|---|---|
 | denikson/BepInExPack_Valheim | 5.4.2360 | Загрузчик |
-| catosaurluna/CatosAntiCheat | 1.0.4 | Допуск при подключении |
+| catosaurluna/CatosAntiCheat | 1.1.1 | Допуск при подключении |
 | Chazman/RunicCharacterVault | 1.0.5 | Замена World of Valheim SSC |
 | ValheimModding/Jotunn | 2.30.3 | Зависимость слотов |
-| RandyKnapp/EquipmentAndQuickSlots | 3.2.3 | Z, V, B. Предметы выпадают при смерти |
+| RandyKnapp/EquipmentAndQuickSlots | 3.2.5 | Z, V, B. Предметы выпадают при смерти |
 | Advize/PlantEverything | 1.21.4 | Таймеры растений, остальные параметры новой версии по умолчанию |
 | OdinPlus/TeleportEverything | 3.0.20 | Панель Shift + ↑ |
 | OdinPlus/TeleportCreatures | 0.4.1 | Следующие за игроком союзники, радиус 10 м |
@@ -70,7 +74,7 @@
 
 **Резервные копии.** Резервируй вместе с миром всю папку `BepInEx\config\RunicCharacterVault`, включая characters, backups и enrollment-backups. Не заменяй её при обновлении.
 
-[CatosAntiCheat](https://thunderstore.io/c/valheim/p/catosaurluna/CatosAntiCheat/) настроен на Enforce и Exact. Загруженные серверные плагины обязательны. Разрешённые клиентские плагины и их версии перечислены в [CatosAntiCheat_ExtraWhitelist.txt](config/CatosAntiCheat_ExtraWhitelist.txt). Проверяются сообщаемые GUID и версии, без сверки конфигов или хешей. У MassFarming версия пакета 1.13.0, версия плагина в DLL 1.13. Служебные плагины стороннего менеджера в правила не добавлены.
+[CatosAntiCheat](https://thunderstore.io/c/valheim/p/catosaurluna/CatosAntiCheat/) настроен на Enforce и Exact. Загруженные серверные плагины обязательны. Разрешённые клиентские плагины и их версии перечислены в [CatosAntiCheat_ExtraWhitelist.txt](config/CatosAntiCheat_ExtraWhitelist.txt). Проверяются сообщаемые GUID и версии. Дополнительная проверка SHA-256 в версии 1.1.1 отключена по умолчанию. Настройки игроков не сверяются. У MassFarming версия пакета 1.13.0, версия плагина в DLL 1.13. Служебные плагины стороннего менеджера в правила не добавлены.
 
 ### Отличия от прежней сборки
 
